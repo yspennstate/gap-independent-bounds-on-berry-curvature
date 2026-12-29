@@ -1,0 +1,4 @@
+D=2: found 1, predicted 1, Bezout of the two Krylov determinants 1
+D=3: found 5, predicted 5, Bezout of the two Krylov determinants 9
+D=4: found 14, predicted 14, Bezout of the two Krylov determinants 36
+D=5: found 30, predicted 30, Bezout of the two Krylov determinants 100

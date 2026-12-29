@@ -1,0 +1,26 @@
+\begin{tikzpicture}[x=1cm,y=1cm,every node/.style={font=\footnotesize}]
+\begin{scope}
+\clip (-0.02,-0.02) rectangle (11.020,5.680);
+\draw[very thick,blue!70!black] (0.000,4.232) -- (2.189,3.904) -- (3.844,3.500) -- (5.500,2.995) -- (7.689,2.097) -- (9.344,1.265) -- (11.000,0.609);
+\fill[blue!70!black] (11.000,0.609) circle (2.0pt);
+\fill[blue!70!black] (9.344,1.265) circle (2.0pt);
+\fill[blue!70!black] (7.689,2.097) circle (2.0pt);
+\fill[blue!70!black] (5.500,2.995) circle (2.0pt);
+\fill[blue!70!black] (3.844,3.500) circle (2.0pt);
+\fill[blue!70!black] (2.189,3.904) circle (2.0pt);
+\fill[blue!70!black] (0.000,4.232) circle (2.0pt);
+\draw[dashed,black!55] (0.000,4.480) -- (11.000,4.480);
+\end{scope}
+\draw (0,0) rectangle (11.000,5.600);
+\draw (0.000,0) -- (0.000,-0.08) node[below] {$0.002$};
+\draw (3.844,0) -- (3.844,-0.08) node[below] {$0.01$};
+\draw (7.689,0) -- (7.689,-0.08) node[below] {$0.05$};
+\draw (11.000,0) -- (11.000,-0.08) node[below] {$0.2$};
+\draw (0,0.000) -- (-0.08,0.000) node[left] {$0$};
+\draw (0,1.120) -- (-0.08,1.120) node[left] {$0.25$};
+\draw (0,2.240) -- (-0.08,2.240) node[left] {$0.5$};
+\draw (0,3.360) -- (-0.08,3.360) node[left] {$0.75$};
+\draw (0,4.480) -- (-0.08,4.480) node[left] {$1$};
+\node[below] at (5.500,-0.55) {coupling $\varepsilon$};
+\node[rotate=90,above] at (-1.0,2.800) {total over the four disks $/\,(4\kappa)$};
+\end{tikzpicture}

@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=1cm,y=1cm,every node/.style={font=\footnotesize}]
+\node[anchor=south west,inner sep=0] at (0,0) {\includegraphics[width=5.200cm,height=5.200cm]{figs/lattice_omega.png}};
+\begin{scope}\clip (0,0) rectangle (5.200,5.200);
+\end{scope}
+\draw (0,0) rectangle (5.200,5.200);
+\draw (0.000,0) -- (0.000,-0.08) node[below] {$0$};
+\draw (0,0.000) -- (-0.08,0.000) node[left] {$0$};
+\draw (2.600,0) -- (2.600,-0.08) node[below] {$\pi$};
+\draw (0,2.600) -- (-0.08,2.600) node[left] {$\pi$};
+\draw (5.200,0) -- (5.200,-0.08) node[below] {$2\pi$};
+\draw (0,5.200) -- (-0.08,5.200) node[left] {$2\pi$};
+\node[below] at (2.600,-0.5) {$k_x$};
+\node[left] at (-0.55,2.600) {$k_y$};
+\end{tikzpicture}

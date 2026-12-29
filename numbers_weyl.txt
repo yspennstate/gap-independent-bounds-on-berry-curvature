@@ -1,0 +1,7 @@
+Weyl cone p.sigma, integral / (pi R): 4.000, 4.000, 4.000, 4.000, 4.000, 4.000, 4.000
+random three-parameter D=3: integral / (pi N_D R) = 0.151, 0.378, 0.868, 1.347, 1.667, 1.986, 2.139
+random three-parameter D=3: integral / (pi N_D R) = 1.419, 1.708, 2.130, 2.288, 2.297, 2.351, 2.365
+random three-parameter D=3: integral / (pi N_D R) = 0.435, 1.177, 1.677, 2.015, 2.121, 2.332, 2.338
+random three-parameter D=4: integral / (pi N_D R) = 0.215, 0.954, 1.502, 1.705, 1.723, 1.677, 1.637
+random three-parameter D=4: integral / (pi N_D R) = 0.186, 0.504, 0.859, 0.976, 1.045, 1.095, 1.116
+random three-parameter D=4: integral / (pi N_D R) = 0.270, 0.730, 1.157, 1.240, 1.267, 1.248, 1.263

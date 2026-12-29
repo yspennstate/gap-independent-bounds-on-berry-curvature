@@ -1,0 +1,17 @@
+\begin{tikzpicture}[x=1cm,y=1cm,every node/.style={font=\footnotesize}]
+\begin{scope}
+\clip (-0.02,-0.02) rectangle (11.020,5.680);
+\fill[blue!70!black] (1.500,0.000) rectangle (4.500,0.000);
+\fill[blue!70!black] (6.500,0.000) rectangle (9.500,5.333);
+\draw[dashed,red!75!black] (10.250,0) -- (10.250,5.600);
+\node[anchor=east] at (10.000,5.067) {bound};
+\end{scope}
+\draw (0,0) rectangle (11.000,5.600);
+\draw (3.000,0) -- (3.000,-0.08) node[below] {$0$};
+\draw (8.000,0) -- (8.000,-0.08) node[below] {$1$};
+\draw (0,0.000) -- (-0.08,0.000) node[left] {$0$};
+\draw (0,2.667) -- (-0.08,2.667) node[left] {$0.5$};
+\draw (0,5.333) -- (-0.08,5.333) node[left] {$1$};
+\node[below] at (5.500,-0.55) {number of real zeros};
+\node[rotate=90,above] at (-1.0,2.800) {fraction of families};
+\end{tikzpicture}

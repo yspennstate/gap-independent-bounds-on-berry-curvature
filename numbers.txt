@@ -1,0 +1,13 @@
+D=2, 600 random families: mean number of real zeros 1.000, largest 1, bound 1
+D=3, 600 random families: mean number of real zeros 2.900, largest 5, bound 5
+D=4, 600 random families: mean number of real zeros 6.097, largest 12, bound 14
+example with 5 real zeros
+lattice D=2, 60 random: int|Omega|/2pi mean 2.86 max 3.79, sum|C| max 2, bound 4
+lattice D=3, 60 random: int|Omega|/2pi mean 7.36 max 10.48, sum|C| max 6, bound 20
+lattice D=4, 60 random: int|Omega|/2pi mean 14.05 max 19.29, sum|C| max 10, bound 56
+vertex model: int_{|X|<R} |Omega| / 2 pi = 0.0428 (R=1), 0.1326 (R=2), 0.2998 (R=4), 0.4776 (R=8), 0.5983 (R=16), 0.6644 (R=32), 0.6981 (R=64), 0.7151 (R=128), 0.7236 (R=256)
+extrapolated kappa 0.7320
+four planes, smallest vertex distance 0.754: disks of radius a third of it, total / (4 kappa) = 0.1359 (eps=0.2), 0.2825 (eps=0.1), 0.4682 (eps=0.05), 0.6686 (eps=0.02), 0.7813 (eps=0.01), 0.8714 (eps=0.005), 0.9446 (eps=0.002)
+one random D=2: int_{|p|<R} |Omega|/2pi = 0.217, 0.731, 0.932, 0.983, 0.996, 0.999 ; bound 1
+one random D=3: int_{|p|<R} |Omega|/2pi = 0.624, 2.101, 2.782, 2.888, 2.913, 2.920 ; bound 5
+one random D=4: int_{|p|<R} |Omega|/2pi = 2.839, 4.442, 4.689, 4.752, 4.768, 4.771 ; bound 14

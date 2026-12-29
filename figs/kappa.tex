@@ -1,0 +1,32 @@
+\begin{tikzpicture}[x=1cm,y=1cm,every node/.style={font=\footnotesize}]
+\begin{scope}
+\clip (-0.02,-0.02) rectangle (11.020,5.680);
+\draw[very thick,blue!70!black] (0.000,0.240) -- (1.375,0.742) -- (2.750,1.679) -- (4.125,2.675) -- (5.500,3.351) -- (6.875,3.720) -- (8.250,3.909) -- (9.625,4.004) -- (11.000,4.052);
+\fill[blue!70!black] (0.000,0.240) circle (2.0pt);
+\fill[blue!70!black] (1.375,0.742) circle (2.0pt);
+\fill[blue!70!black] (2.750,1.679) circle (2.0pt);
+\fill[blue!70!black] (4.125,2.675) circle (2.0pt);
+\fill[blue!70!black] (5.500,3.351) circle (2.0pt);
+\fill[blue!70!black] (6.875,3.720) circle (2.0pt);
+\fill[blue!70!black] (8.250,3.909) circle (2.0pt);
+\fill[blue!70!black] (9.625,4.004) circle (2.0pt);
+\fill[blue!70!black] (11.000,4.052) circle (2.0pt);
+\end{scope}
+\draw (0,0) rectangle (11.000,5.600);
+\draw (0.000,0) -- (0.000,-0.08) node[below] {$1$};
+\draw (1.375,0) -- (1.375,-0.08) node[below] {$2$};
+\draw (2.750,0) -- (2.750,-0.08) node[below] {$4$};
+\draw (4.125,0) -- (4.125,-0.08) node[below] {$8$};
+\draw (5.500,0) -- (5.500,-0.08) node[below] {$16$};
+\draw (6.875,0) -- (6.875,-0.08) node[below] {$32$};
+\draw (8.250,0) -- (8.250,-0.08) node[below] {$64$};
+\draw (9.625,0) -- (9.625,-0.08) node[below] {$128$};
+\draw (11.000,0) -- (11.000,-0.08) node[below] {$256$};
+\draw (0,0.000) -- (-0.08,0.000) node[left] {$0$};
+\draw (0,1.400) -- (-0.08,1.400) node[left] {$0.25$};
+\draw (0,2.800) -- (-0.08,2.800) node[left] {$0.5$};
+\draw (0,4.200) -- (-0.08,4.200) node[left] {$0.75$};
+\draw (0,5.600) -- (-0.08,5.600) node[left] {$1$};
+\node[below] at (5.500,-0.55) {radius $R$};
+\node[rotate=90,above] at (-1.0,2.800) {$\int_{|p|<R}\sum_j|\Omega_j|\,/\,2\pi$};
+\end{tikzpicture}

@@ -1,0 +1,26 @@
+\begin{tikzpicture}[x=1cm,y=1cm,every node/.style={font=\footnotesize}]
+\begin{scope}
+\clip (-0.02,-0.02) rectangle (11.020,5.680);
+\fill[blue!70!black] (0.532,0.000) rectangle (1.597,0.000);
+\fill[blue!70!black] (2.306,0.000) rectangle (3.371,1.655);
+\fill[blue!70!black] (4.081,0.000) rectangle (5.145,0.000);
+\fill[blue!70!black] (5.855,0.000) rectangle (6.919,4.530);
+\fill[blue!70!black] (7.629,0.000) rectangle (8.694,0.000);
+\fill[blue!70!black] (9.403,0.000) rectangle (10.468,1.282);
+\draw[dashed,red!75!black] (10.734,0) -- (10.734,5.600);
+\node[anchor=east] at (10.645,5.077) {bound};
+\end{scope}
+\draw (0,0) rectangle (11.000,5.600);
+\draw (1.065,0) -- (1.065,-0.08) node[below] {$0$};
+\draw (2.839,0) -- (2.839,-0.08) node[below] {$1$};
+\draw (4.613,0) -- (4.613,-0.08) node[below] {$2$};
+\draw (6.387,0) -- (6.387,-0.08) node[below] {$3$};
+\draw (8.161,0) -- (8.161,-0.08) node[below] {$4$};
+\draw (9.935,0) -- (9.935,-0.08) node[below] {$5$};
+\draw (0,0.000) -- (-0.08,0.000) node[left] {$0$};
+\draw (0,1.867) -- (-0.08,1.867) node[left] {$0.25$};
+\draw (0,3.733) -- (-0.08,3.733) node[left] {$0.5$};
+\draw (0,5.600) -- (-0.08,5.600) node[left] {$0.75$};
+\node[below] at (5.500,-0.55) {number of real zeros};
+\node[rotate=90,above] at (-1.0,2.800) {fraction of families};
+\end{tikzpicture}
